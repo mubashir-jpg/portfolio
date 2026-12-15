@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { BrowserRouter, Route, Routes } from 'react-router-dom';
+import { BrowserRouter, Route, Routes, Navigate } from 'react-router-dom';
 import './App.css';
 import { LoadingScreen } from './component/LoadingScreen';
 import { Navbar } from './component/section/Navbar';
@@ -26,7 +26,7 @@ function App() {
 <Mobilmenu menuopen={menuopen} setmenuopen={setmenuopen}/>
    
    <Routes>
-
+ <Route path="/" element={<Navigate to="/Home" replace />} />
   
      <Route path='/Home' element={<Home />}/>
      <Route path='/About' element={<About />}/>
