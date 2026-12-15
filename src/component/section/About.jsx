@@ -1,61 +1,118 @@
-import { Revealonscroll } from "../Revealonscroll"
 
 export const About = () => {
 
-    const frontendskill = ["HTML", "CSS", "TAILWINDCSS", "BOOTSTRAP", "JAVASCRIPT", "REACT"]
-    const backend = ["PHP", 'DATABASE', "XAMPP"]
-    return <section>
-        <div className="max-w-3xl mx-auto px-4">
-            <h2 className="text-3xl font-bold mb-8 bg-gradient-to-r from-blue-500 to-cyan-400  bg-clip-text  text-transparent text-center">About</h2>
-            <div className="glass rounded-xl p-8 border-white/10 border hover:-translate-y-1 transition-all">
-                <p className="text-gray-300 mb-6">
+    const frontendSkills = [
+        "HTML",
+        "CSS",
+        "TAILWIND CSS",
+        "BOOTSTRAP",
+        "JAVASCRIPT",
+        "REACT",
+    ];
 
-                    a passionate and eager-to-learn Frontend Developer. I'm currently focusing on mastering HTML, CSS, Tailwind CSS, JavaScript, and React. I love creating clean, responsive, and user-friendly websites. My goal is to build intuitive web experiences while continually improving my skills and knowledge in web development. I'm excited to take on new challenges and grow as a developer!
+    const backendSkills = [
+        "PHP",
+        "DATABASE",
+        "XAMPP",
+    ];
 
-                </p>
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                    <div className="rounded-xl p-6 hover:-translate-y-1 transition-all">
-                        <h3 className="text-xl font-bold mb-4">Frontend</h3>
-                        <div className="flex flex-wrap gap-2">
-                            {frontendskill.map((skill, key) => (
-                                <span key={key} className="bg-blue-500/10 text-blue-500 py-1 px-3 rounded-full text-sm hover:bg-blue-50/20 hover:shodow-[0_2px_8px_rbga(50,130,246,0.2)] transition">
-                                    {skill}
-                                </span>
-                            ))}
+    return (
+        <section
+            id="about"
+            className="w-full pt-28 pb-8 scroll-mt-20"
+        >
+            <div className="max-w-2xl mx-auto px-4">
+
+                {/* About Heading */}
+                <h2 className="text-2xl font-bold mb-5 bg-gradient-to-r from-blue-500 to-cyan-400 bg-clip-text text-transparent text-center">
+                    About
+                </h2>
+
+                {/* About Card */}
+                <div className="glass rounded-xl p-4 md:p-5 border border-white/10 hover:-translate-y-1 transition-all">
+
+                    <p className="text-gray-300 text-sm leading-relaxed mb-4">
+                        I am a passionate and eager-to-learn Web Developer
+                        with experience in building clean, responsive, and
+                        user-friendly websites. I have experience with React,
+                        JavaScript, Tailwind CSS, and PHP. I enjoy creating
+                        intuitive web experiences while continuously
+                        improving my skills and exploring new technologies.
+                    </p>
+
+                    {/* Skills Grid */}
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+
+                        {/* Frontend Skills */}
+                        <div className="p-2">
+                            <h3 className="text-lg font-bold mb-3">
+                                Frontend
+                            </h3>
+
+                            <div className="flex flex-wrap gap-2">
+                                {frontendSkills.map((skill) => (
+                                    <span
+                                        key={skill}
+                                        className="bg-blue-500/10 text-blue-500 py-1 px-2.5 rounded-full text-xs hover:bg-blue-500/20 transition"
+                                    >
+                                        {skill}
+                                    </span>
+                                ))}
+                            </div>
                         </div>
 
-                    </div>
-                    <div className="rounded-xl p-6 hover:-translate-y-1 transition-all">
-                        <h3 className="text-xl font-bold mb-4">backend</h3>
-                        <div className="flex flex-wrap gap-2">
-                            {backend.map((tech, key) => (
-                                <span key={key} className="bg-blue-500/10 text-blue-500 py-1 px-3 rounded-full text-sm hover:bg-blue-50/20 hover:shodow-[0_2px_8px_rbga(50,130,246,0.2)] transition">
-                                    {tech}
-                                </span>
-                            ))}
+                        {/* Backend Skills */}
+                        <div className="p-2">
+                            <h3 className="text-lg font-bold mb-3">
+                                Backend
+                            </h3>
+
+                            <div className="flex flex-wrap gap-2">
+                                {backendSkills.map((skill) => (
+                                    <span
+                                        key={skill}
+                                        className="bg-blue-500/10 text-blue-500 py-1 px-2.5 rounded-full text-xs hover:bg-blue-500/20 transition"
+                                    >
+                                        {skill}
+                                    </span>
+                                ))}
+                            </div>
                         </div>
 
                     </div>
                 </div>
 
+                {/* Education Card */}
+                <div className="mt-5 p-4 rounded-xl border border-white/10 hover:-translate-y-1 transition-all">
 
-            </div>
-            <div className="grid grid-cols-1 md:grid-cols-1 gap-6 mt-8">
-                <div className="p-6 rounded-xl border-white/10 border hover:-translate-y-1 transition-all">
-                    <  h2 className="text-3xl font-bold mb-8 bg-gradient-to-r from-blue-500 to-cyan-400  bg-clip-text  text-transparent text-center">Education</h2>
-                    <ul className="list-disc list-inside text-gray-between space-y-2">
+                    <h2 className="text-2xl font-bold mb-4 bg-gradient-to-r from-blue-500 to-cyan-400 bg-clip-text text-transparent text-center">
+                        Education
+                    </h2>
+
+                    <ul className="list-disc list-inside text-gray-300 text-sm space-y-2">
+
                         <li>
-                            <strong>Computer Science student currently in my 6th semester of a BS in Computer Science at Abdul Wali Khan University Mardan. </strong> <strong>
-                                I started my journey in 2022, and I’m set to graduate in 2026. During my time at university, I’ve developed a strong interest in web development, and I’m currently learning HTML, CSS, Tailwind CSS, JavaScript, and React. I’m passionate about creating user-friendly websites and continually improving my skills to become a proficient frontend developer.</strong>
+                            <strong>
+                                Bachelor of Science in Computer Science
+                            </strong>
+
+                            <p className="ml-5 text-gray-400">
+                                Abdul Wali Khan University Mardan (AWKUM)
+                                — Graduated in 2025.
+                            </p>
                         </li>
+
                         <li>
-                            Relevant coursework:: C++, OOP, DSA, DATABASE, WEB Devolpment
+                            <strong>Relevant Coursework:</strong>
+                            {" "}
+                            C++, OOP, DSA, Database Systems,
+                            Web Development.
                         </li>
+
                     </ul>
                 </div>
+
             </div>
-
-        </div>
-
-    </section>
-}
+        </section>
+    );
+};
