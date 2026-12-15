@@ -1,0 +1,15 @@
+name: portfolio
+
+on:
+  push:
+  branches: [ main ]
+
+jobs:
+ demo:
+ run-on:  ubuntu-latest
+steps: 
+ - name: greating
+ 
+  run: echo "running"
+
+  
